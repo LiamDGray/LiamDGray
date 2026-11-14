@@ -1,62 +1,60 @@
-```
-+-+-+-+-+-+-+-+-+ +-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|E|V|I|D|E|N|C|E| |I|N|F|R|A|S|T|R|U|C|T|U|R|E|
-+-+-+-+-+-+-+-+-+ +-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-```
-
 # Liam D. Gray
 
-**Evidence Infrastructure & High-Assurance AI Systems** → [liamdgray.com](https://liamdgray.com)
+**Technical editor.** I check documentation against the code it describes, and technical reports against the sources they cite. → [liamdgray.com](https://liamdgray.com)
 
-I engineer deterministic infrastructure for autonomous AI in high-liability environments: extracting fragile signals from the real world, validating them mathematically and cryptographically, and surfacing them as auditable artifacts.
+Most editing catches sentences that are unclear. The expensive errors are the ones that read perfectly and contradict the implementation — a documented status code the handler never returns, a parameter renamed two releases ago, a number that was plausible and invented. Finding those requires being able to open the repository.
 
-**Extract → Validate → Surface**
-
-High-Assurance Model Context Protocol (MCP) · High-Performance Rust · Hardened Safety Invariants · Forensic Audit Ledgers · Resilient Ingestion
+That is what the ECE degree and the embedded years are for.
 
 ---
 
-## 🏛️ Featured Architectures & Core Systems
+## What I do
 
-- **medplum-mcp** — *High-Assurance Model Context Protocol (MCP 2.3+) Server for HL7 FHIR Healthcare*
-  - Dual-stack Python reference server and high-throughput Rust Cargo workspace with Linux pipe zero-copy `splice(2)` IPC and Axum SSE/HTTP streaming.
-  - Compile-time affine typestates and runtime non-bypassable safety gates restricting autonomous AI actions strictly to draft states (zero unauthorized commitments).
-  - Deterministic safety gates with Unicode NFKC homoglyph evasion defense and automated FSM reachability invariant verification.
-  - 3-tier SIMD token distillation (>89–95% context reduction) and HMAC-SHA256 unbroken hash-chained audit flight recorder.
+- **Developer documentation** — READMEs, integration guides, tutorials, checked against the code.
+- **API references** — endpoints, parameters, status codes, and error shapes compared with the implementation.
+- **Technical reports** — claims traced back to the sources supposed to support them.
+- **Documentation audits** — what is missing, what is wrong, and what to fix first.
 
-- **Verus** — *Hallucination-Free Exhaustive Document Audit Engine*
-  - Eliminates probabilistic embedding-similarity RAG in favor of exhaustive λ-RLM paragraph analysis for high-liability legal, clinical, and financial diligence.
-  - Every claim and conclusion is structurally bound to its primary textual source; hallucination is rendered an architectural impossibility.
+Every job ships two files: the corrected document, and a change log explaining each change — including the places I refused to invent a fact and asked a question instead.
 
-- **ScraperForge** — *Autonomous Scraper Synthesis Compiler & Resilient Runtime*
-  - Intelligent extraction forge that reverse-engineers target web interfaces, deduces extraction strategies (API hooks, hydration states, DOM traversal), and generates declarative recipe contracts.
-  - Integrates semantic dry-run verification and diff-guided LLM self-healing to repair brittle selectors and compile hardened, production-ready collectors.
+[A worked sample →](https://liamdgray.com/editing-sample.html)
+
+I use AI for first passes. The judgment calls and the final text are mine.
 
 ---
 
-## 💼 High-Value Practice Areas
+## What is here
 
-1. **High-Assurance Model Context Protocol (MCP) Infrastructure**:
-   - Custom dual-stack (Python / High-Performance Rust) MCP 2.3+ servers connecting frontier models (Claude Desktop, Claude Code, Cursor, Windsurf) to regulated systems of record (EHRs, ERPs, clinical registries, financial ledgers).
-   - Deterministic safety barriers preventing unintended side-effects and unauthorized state mutations.
-2. **Exhaustive Document Audits & Forensic Knowledge Systems**:
-   - Source-grounded diligence, dose-and-effect mappings, and regulatory compliance verification where missed clauses create legal or operational exposure.
-3. **High-Concurrency Systems & Embedded Telemetry**:
-   - Low-latency systems in Rust, C++, and high-throughput Linux pipe/socket IPC; asynchronous pipeline architecture and cryptographic auditability.
+Public work, mostly building the kind of systems whose documentation I would be editing:
+
+| Repository | What it is |
+| --- | --- |
+| [medplum-mcp](https://github.com/LiamDGray/medplum-mcp) | MCP server for HL7 FHIR healthcare systems — Python reference server and a Rust workspace. |
+| [modbus-mcp](https://github.com/LiamDGray/modbus-mcp) | MCP server for industrial Modbus devices, written in Rust. |
+| [procore-mcp](https://github.com/LiamDGray/procore-mcp) | MCP server for the Procore construction API, written in Python. |
+| [realpeep-public](https://github.com/LiamDGray/realpeep-public) | Public mirror of an anonymous proof-of-capture system using zero-knowledge hardware provenance. |
+| [TrackXY](https://github.com/LiamDGray/TrackXY) | Real-time tracking of a point in webcam video, originally built for a torsion pendulum experiment. |
+| [blog](https://github.com/LiamDGray/blog) | Drafts and notes. |
+
+The rest are forks of other people's projects, kept for reading.
+
+---
+
+## Background
+
+- **Carnegie Mellon University** — B.S. Electrical & Computer Engineering, Research Honors.
+- **Embedded systems** — device drivers, DMA engines, RTOS integration, hardware bring-up. Assembly-level debugging, where a wrong comment is a wrong system.
+- **Teaching** — substitute and guest teacher across hundreds of classrooms, 2017 to present.
+- **Research** — literature pipelines and graph-based evidence systems, documented and maintained.
 
 ---
 
-## 🎓 Background & Lineage
+## Working together
 
-- **Carnegie Mellon University**: B.S. Electrical & Computer Engineering (ECE).
-- **Qualcomm (#2708)**: Mobile Station Software (DMSS) — high-reliability embedded wireless communications.
-- **Wabtec**: Locomotive cab electronic instrumentation (fuel gauges, temperature monitoring, cab radio systems, and telemetry).
-- **Core Philosophy**: Systems engineering applied to verifiable truth. When correctness is non-negotiable, deterministic engineering beats heuristic vibes.
-
----
+Small, scoped editing engagements. Fixed price, quoted before work begins, one at a time.
 
 <p align="center">
   <a href="https://liamdgray.com">Website</a> •
-  <a href="https://linkedin.com/in/liamdgray">LinkedIn</a> •
-  <a href="https://github.com/LiamDGray">GitHub</a>
+  <a href="https://liamdgray.com/editing-sample.html">Editing sample</a> •
+  <a href="https://liamdgray.com/contact.html">Contact</a>
 </p>
