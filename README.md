@@ -1,6 +1,6 @@
 # Liam D. Gray
 
-**Technical editor.** I check documentation against the code it describes, and technical reports against the sources they cite. → [liamdgray.com](https://liamdgray.com)
+I check documentation against the code it describes, and technical reports against the sources they cite. → [liamdgray.com](https://liamdgray.com)
 
 Most editing catches sentences that are unclear. The expensive errors are the ones that read perfectly and contradict the implementation — a documented status code the handler never returns, a parameter renamed two releases ago, a number that was plausible and invented. Finding those requires being able to open the repository.
 
