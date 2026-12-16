@@ -29,11 +29,7 @@ Public work, mostly building the kind of systems whose documentation I would be 
 
 | Repository | What it is |
 | --- | --- |
-| [medplum-mcp](https://github.com/LiamDGray/medplum-mcp) | MCP server for HL7 FHIR healthcare systems — Python reference server and a Rust workspace. |
-| [modbus-mcp](https://github.com/LiamDGray/modbus-mcp) | MCP server for industrial Modbus devices, written in Rust. |
-| [procore-mcp](https://github.com/LiamDGray/procore-mcp) | MCP server for the Procore construction API, written in Python. |
 | [realpeep-public](https://github.com/LiamDGray/realpeep-public) | Public mirror of an anonymous proof-of-capture system using zero-knowledge hardware provenance. |
-| [TrackXY](https://github.com/LiamDGray/TrackXY) | Real-time tracking of a point in webcam video, originally built for a torsion pendulum experiment. |
 | [blog](https://github.com/LiamDGray/blog) | Drafts and notes. |
 
 The rest are forks of other people's projects, kept for reading.
